@@ -1,0 +1,21 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Käynnistä PHP Docker",
+      "type": "shell",
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-p",
+        "8080:80",
+        "-v",
+        "${workspaceFolder}:/var/www/html",
+        "php:8.5-apache"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
