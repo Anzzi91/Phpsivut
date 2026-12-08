@@ -1,5 +1,5 @@
 <footer>
-    <p>&copy; <?= date('Y') ?> Minun sivut</p>
+    <p>&copy; <?= date('Y') ?> Anssi</p>
 </footer>
 </body>
 </html>
