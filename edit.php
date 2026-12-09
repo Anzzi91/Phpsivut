@@ -1,4 +1,3 @@
-
 <?php
 
 $numero = $_GET['numero'] ?? '';
