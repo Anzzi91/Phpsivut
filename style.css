@@ -1,0 +1,79 @@
+
+body {
+    background-color: #202936;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1, h2 {
+    color: #d6b66c;
+}
+
+nav {
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #d6b66c;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #2d3948;
+}
+
+th {
+    background-color: #40536a;
+    color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #64748b;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:hover {
+    background-color: #3b4b5e;
+}
+
+a {
+    color: #e5c779;
+}
+
+button {
+    background-color: #b39450;
+    color: #202936;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d6b66c;
+}
+/* Lomakkeiden tyylit */
+
+input {
+    background-color: #2d3948;
+    color: #ffffff;
+    border: 1px solid #d6b66c;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: 2px solid #d6b66c;
+}
+
+label {
+    color: #eeeeee;
+}

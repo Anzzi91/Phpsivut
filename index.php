@@ -1,5 +1,5 @@
 <?php
-$otsikko = 'Etusivu';
+$otsikko = 'FFXIV - Hahmojen hallinta';
 require 'head.php';
 require 'nav.php';
 require 'body.php';
